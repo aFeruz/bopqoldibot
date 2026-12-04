@@ -415,3 +415,9 @@ sqlite3 data/bot.db ".backup 'backups/bot-$(date +%F).db'"
 ```
 
 Tiklash uchun botni to'xtatib, faylni `data/bot.db` o'rniga qo'yish kifoya.
+
+---
+
+## Litsenziya
+
+[MIT](LICENSE) © aFeruz
